@@ -1,0 +1,173 @@
+body { font-family: sans-serif; padding: 80px; text-align: center; font-weight: bold;
+background-color:rgb(133, 21, 148) ;   
+}
+
+.main {
+  display: flex;
+  align-items: center; 
+  padding: 10px 20px;
+  background-color: #2B012E; 
+  color: white;
+}
+
+.footer{
+  clear:both;
+  margin-right: 10px;
+  width: 100%;
+  background-color: #2B012E; 
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 10px 20px;
+
+}
+
+.gun{
+margin-top:30px  ;  
+margin-bottom:30px ;
+  width: 150px;     
+  height: auto; 
+  
+}
+
+.capsule{
+    margin-bottom: 10px;
+}
+
+.background{
+   border-radius: 5px;
+  height:30cap;     
+  width: auto;       
+  margin-right: 15px;
+}
+
+.banner{
+    border-radius: 5px;
+  height: 130pt;     
+  width: auto;       
+  margin-right: 15px;
+}
+
+.logo-links{
+    border-radius: 5px;
+  height: 60px;     
+  width: auto;       
+  margin-right: 15px; 
+}
+
+.logo {
+border-radius: 5px;
+  height: 60px;     
+  width: auto;       
+  margin-right: 15px; 
+}
+
+.main-nav {
+    margin-top: 10px ;
+    margin-bottom: 10px ;
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+  background-color: #2B012E; 
+  padding: 15px 5px;
+  border: 3px solid rgb(255, 255, 255);   
+}
+
+.nav-links {
+  display: flex;            
+  list-style: none;          
+  gap: 30px;                 
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-family: sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.article-1{
+    margin-top: 10px ;
+    margin-bottom: 10px ;
+    width: 40%; float: left;
+  align-items: center;
+  padding: 10px 20px;
+   border: 3px solid rgb(255, 255, 255); 
+  background-color: #2B012E; 
+  color: white;
+}
+
+.article-2{
+   margin-top: 10px ;
+    margin-bottom: 10px ;
+    width: 40%; float: right;
+  align-items: center;
+  padding: 10px 20px;
+   border: 3px solid rgb(255, 255, 255); 
+  background-color: #2B012E; 
+  color: white;
+}
+
+.aside-1{
+    margin-top: 10px ;
+    margin-bottom: 10px ;
+    display: flex;
+    float: right;
+  align-items: center; 
+  padding: 10px 20px;
+  border: 3px solid rgb(255, 255, 255); 
+  background-color: #2B012E; 
+  color: white;
+
+}
+
+.otherpicture{
+  height: 190px;     
+  width: auto;       
+  margin-right: 15px; 
+}
+
+.agentpool{
+   height: 450px;     
+  width: auto;       
+  margin-right: 15px; 
+}
+
+.info-1{
+    margin-top: 10px ;
+    margin-bottom: 10px ;
+    width: 42%; float: left;
+  align-items: center;
+  padding: 10px 20px;
+   border: 3px solid rgb(255, 255, 255); 
+  background-color: #2B012E; 
+  color: white;
+}
+
+.info-2{
+    margin-top: 10px ;
+    margin-bottom: 10px ;
+    width: 42%; float: right;
+  align-items: center;
+  padding: 10px 20px;
+   border: 3px solid rgb(255, 255, 255); 
+   background-position: 45%;
+   background-repeat: no-repeat;
+ background-image: url("./images/background_prx.jpg") ;
+  color: white;
+}
+
+.section{
+  margin-top: 10px;
+  padding: 10px;
+  border: 3px solid rgb(255, 255, 255);
+  text-align: justify;
+}
+
+.quote{
+  height: 380px;     
+  width: auto;       
+  margin-right: 15px; 
+}
